@@ -40,7 +40,7 @@ const ResponsiveGuard = ({ children }) => {
   const { addToast } = useToast();
   const hasNotifiedRef = useRef(false);
 
-  const isRestrictedRoute = location.pathname !== '/new-register';
+  const isRestrictedRoute = location.pathname !== '/new-register' && location.pathname !== '/';
 
   useEffect(() => {
     if (isMobileOrTablet && isRestrictedRoute) {
@@ -94,7 +94,7 @@ const App = () => {
                 <Route path="/people" element={<Personas />} />
                 <Route path="/all-records" element={<TodosRegistros />} />
                 <Route path="/new-register" element={<NuevoRegistro />} />
-                <Route path="*" element={<Navigate to="/home" replace />} />
+                <Route path="*" element={<Navigate to={localStorage.getItem('lock_token') ? "/all-records" : "/new-register"} replace />} />
               </Routes>
             </ResponsiveGuard>
           </RouteGuard>

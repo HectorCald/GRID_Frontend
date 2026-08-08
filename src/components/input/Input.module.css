@@ -28,7 +28,7 @@
 .input {
   width: 100%;
   padding: 10px 36px 10px 14px;
-  font-size: 14px;
+  font-size: 16px;
   min-height: 40px;
   border: 1px solid var(--quaternary-color);
   border-radius: 5px;
