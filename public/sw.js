@@ -1,4 +1,4 @@
-const CACHE_NAME = 'grid-pwa-v2';
+const CACHE_NAME = 'grid-pwa-v3';
 const urlsToCache = [
   '/',
   '/index.html',
