@@ -1,0 +1,178 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dark-color);
+}
+
+.requiredAsterisk {
+  color: var(--error-color, #e53e3e);
+  margin-left: 4px;
+}
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 36px 10px 14px;
+  font-size: 14px;
+  min-height: 40px;
+  border: 1px solid var(--quaternary-color);
+  border-radius: 5px;
+  outline: none;
+  background-color: var(--secondary-color);
+  color: var(--dark-color);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus {
+  border-color: var(--primary-color);
+}
+
+.input::placeholder {
+  color: var(--tertiary-color);
+}
+
+.clearButton {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: var(--tertiary-color);
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  transition: color 0.15s ease, background-color 0.15s ease;
+  z-index: 2;
+}
+
+.clearButton:hover {
+  color: var(--dark-color);
+  background-color: var(--quaternary-color);
+}
+
+.arrowIcon {
+  position: absolute;
+  right: 10px;
+  font-size: 18px !important;
+  fill: var(--tertiary-color) !important;
+  transition: transform 0.2s ease, fill 0.2s ease;
+  pointer-events: none;
+}
+
+.arrowOpen {
+  position: absolute;
+  right: 10px;
+  font-size: 18px !important;
+  fill: var(--primary-color) !important;
+  transform: rotate(180deg);
+  transition: transform 0.2s ease, fill 0.2s ease;
+  pointer-events: none;
+}
+
+.selectDropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  background-color: var(--secondary-color);
+  border: 1px solid var(--quaternary-color);
+  border-radius: 5px;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  list-style: none;
+  padding: 4px 0;
+  margin: 0;
+}
+
+.selectOption {
+  padding: 8px 14px;
+  font-size: 14px;
+  color: var(--dark-color);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.selectOption:hover {
+  background-color: var(--quaternary-color);
+  color: var(--primary-color);
+}
+
+.selectOptionSelected {
+  background-color: var(--quaternary-color);
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.checkboxContainer {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 14px;
+  color: var(--dark-color);
+}
+
+.checkboxIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px !important;
+  fill: var(--tertiary-color);
+  transition: fill 0.15s ease;
+}
+
+.checkboxChecked {
+  fill: var(--primary-color) !important;
+}
+
+.checkboxLabel {
+  font-weight: 500;
+}
+
+.error {
+  border-color: var(--error-color);
+}
+
+.errorMessage {
+  font-size: 12px;
+  color: var(--error-color);
+}
+
+.input[type="number"]::-webkit-inner-spin-button,
+.input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.readOnly {
+  opacity: 0.6;
+  pointer-events: none;
+  background-color: var(--secondary-color);
+  cursor: not-allowed !important;
+}

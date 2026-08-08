@@ -1,0 +1,55 @@
+.pageLayout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: var(--white-color, #ffffff);
+}
+
+.bodyContainer {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 22px 30px;
+  background-color: var(--white-color, #ffffff);
+}
+
+.container {
+  width: 100%;
+}
+
+.title {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark-color, #1e2022);
+  text-transform: uppercase;
+}
+
+.formContainer {
+  max-width: 500px;
+}
+
+.registroCard {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  border-radius: 12px;
+  border: 1px solid var(--quaternary-color);
+}
+
+@media (max-width: 768px) {
+  .registroCard {
+    max-width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}

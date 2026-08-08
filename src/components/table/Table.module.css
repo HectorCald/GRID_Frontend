@@ -1,0 +1,198 @@
+.tableContainer {
+  width: 100%;
+  height: calc(100vh - 180px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: visible;
+}
+
+.tableHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 16px;
+  flex-shrink: 0;
+  padding: 16px;
+  border: 1px solid var(--quaternary-color, #2d333b);
+  border-radius: 8px;
+  position: relative;
+  z-index: 20;
+}
+
+.searchBox {
+  max-width: 360px;
+  width: 100%;
+}
+
+.searchBox > div,
+.filterBox > div {
+  margin-bottom: 0 !important;
+}
+
+.tableWrapper {
+  width: 100%;
+  flex: 1;
+  overflow: auto;
+  border: 1px solid var(--quaternary-color, #2d333b);
+  border-radius: 8px;
+  background-color: var(--white-color, #121417);
+  position: relative;
+  z-index: 1;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+  table-layout: fixed;
+  word-wrap: break-word;
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: var(--secondary-color, #1e2227);
+  color: var(--dark-color, #e2e8f0);
+  font-weight: 600;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--quaternary-color, #2d333b);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--quaternary-color, #2d333b);
+  color: var(--dark-color, #e2e8f0);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background-color: var(--quaternary-color, #2d333b);
+}
+
+.tableFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: var(--secondary-color, #1e2227);
+  border: 1px solid var(--quaternary-color, #2d333b);
+  border-radius: 8px;
+  flex-shrink: 0;
+  font-size: 13px;
+  color: var(--dark-color, #e2e8f0);
+}
+
+.paginationInfo {
+  font-size: 13px;
+  color: var(--tertiary-color, #8b949e);
+}
+
+.paginationControls span {
+  font-size: 14px;
+  color: var(--tertiary-color);
+}
+
+.actionButton {
+  background: none;
+  border: none;
+  color: var(--tertiary-color);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.actionButton i {
+  font-size: 20px;
+}
+
+.actionButton:hover {
+  background-color: var(--secondary-color);
+  color: var(--white-color);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: var(--secondary-color);
+  border: 1px solid var(--quaternary-color);
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  z-index: 100;
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  padding: 4px 0;
+}
+
+.dropdownItem {
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--dark-color);
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.dropdownItem:hover {
+  background-color: var(--quaternary-color);
+}
+
+.dropdownItem.danger {
+  color: var(--error-color);
+}
+
+.dropdownItem.danger:hover {
+  background-color: rgba(255, 76, 76, 0.1);
+}
+
+.paginationControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pageButton {
+  background-color: var(--quaternary-color, #2d333b);
+  color: var(--dark-color, #e2e8f0);
+  border: 1px solid var(--quaternary-color, #2d333b);
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.pageButton:hover:not(:disabled) {
+  background-color: var(--primary-color, #ff6b00);
+  color: #ffffff;
+}
+
+.pageButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.emptyState {
+  padding: 32px;
+  text-align: center;
+  color: var(--tertiary-color, #8b949e);
+  font-size: 14px;
+}

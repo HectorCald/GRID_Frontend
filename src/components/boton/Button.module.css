@@ -1,0 +1,150 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  text-transform: uppercase;
+  min-height: 40px;
+}
+
+.buttonIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  min-height: 40px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  padding: 0;
+}
+
+.buttonFloat {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease, transform 0.15s ease;
+  outline: none;
+  z-index: 100;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  padding: 0;
+}
+
+.buttonFloat:hover {
+  transform: scale(1.08);
+}
+
+.buttonFloat:active {
+  transform: scale(0.95);
+}
+
+.primary {
+  background-color: var(--primary-color, #0066ff);
+  color: #ffffff;
+  border: 1px solid var(--primary-color, #0066ff);
+}
+
+.primary:hover {
+  background-color: transparent;
+  border-color: var(--primary-color, #0066ff);
+  color: var(--primary-color, #0066ff);
+}
+
+.gray {
+  background-color: #64748b;
+  color: #ffffff;
+  border: 1px solid #64748b;
+}
+
+.gray:hover {
+  background-color: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.error {
+  background-color: var(--error-color, #ff4c4c);
+  color: #ffffff;
+  border: 1px solid var(--error-color, #ff4c4c);
+}
+
+.error:hover {
+  background-color: transparent;
+  border-color: var(--error-color, #ff4c4c);
+  color: var(--error-color, #ff4c4c);
+}
+
+.info {
+  background-color: var(--info-color, #468cfd);
+  color: #ffffff;
+  border: 1px solid var(--info-color, #468cfd);
+}
+
+.info:hover {
+  background-color: transparent;
+  border-color: var(--info-color, #468cfd);
+  color: var(--info-color, #468cfd);
+}
+
+.success {
+  background-color: var(--success-color, rgb(92, 189, 70));
+  color: #ffffff;
+  border: 1px solid var(--success-color, rgb(92, 189, 70));
+}
+
+.success:hover {
+  background-color: transparent;
+  border-color: var(--success-color, rgb(92, 189, 70));
+  color: var(--success-color, rgb(92, 189, 70));
+}
+
+.dotsContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: currentColor;
+  border-radius: 50%;
+  animation: wave 1.2s infinite ease-in-out;
+}
+
+.dot:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.dot:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+@keyframes wave {
+  0%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-5px);
+  }
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}

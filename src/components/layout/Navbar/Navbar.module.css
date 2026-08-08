@@ -1,0 +1,29 @@
+.navbar {
+  height: 60px;
+  width: 100%;
+  background-color: var(--white-color, #ffffff);
+  border-bottom: 1px solid var(--quaternary-color, #d1d5db);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  user-select: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.brandDark {
+  color: var(--dark-color, #1e2022);
+}
+
+.brandOrange {
+  color: var(--primary-color, #ff6b00);
+}
