@@ -62,6 +62,8 @@ const Input = ({
             readOnly={readOnly}
             disabled={readOnly}
             className={`${styles.input} ${error ? styles.error : ''}`}
+            inputMode={type === 'number' ? 'numeric' : undefined}
+            pattern={type === 'number' ? '[0-9]*' : undefined}
             {...props}
           />
         )}
